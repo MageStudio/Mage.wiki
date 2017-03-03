@@ -80,7 +80,7 @@ These are the last set of controls that come with Wage as a default controls. Wh
 
 ### There are a lot of options that come with these three choices for controls. These are here so that you can tweak them to your heart's desire. All of them can be modified by using:
 
-    Controls.options.fly.<option> = <value>;
+    Controls.options.<type>.<option> = <value>;
 
 
 
