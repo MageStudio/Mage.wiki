@@ -93,7 +93,7 @@ Here are some of the key options:
   - movementSpeedMultiplier (default: 1) { This is changed to 0.1 when the user hold the alt key }
   - movementSpeed (default: 1) { The movement speed of the object }
   - rollSpeed (default: 0.005) { The roll speed (pitch and yaw) of the object }
-  - dragToLook (default: !1) { Whether or not the left mouse buttonmust be held down to look }
+  - dragToLook (default: !1) { Whether or not the left mouse button must be held down to look }
   - autoForward (default: !1) { Whether or not the player is automatically moving forward }
 
 Most of these are self explanatory, but if you have a question, you can always ask one of our super helpful and hardworking mods!
