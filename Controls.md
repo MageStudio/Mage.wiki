@@ -9,11 +9,15 @@ Wage has (at the moment) three different control groups that you have to choose 
 ### Control Scheme:
 
 ***W***: Forward
+
 ***A***: Strafe Left
+
 ***S***: Backward
+
 ***D***: Strafe Right
 
 ***Q***: Pitch Left
+
 ***R***: Pitch Right
 
 ***ALT***: Slow-Down
@@ -31,8 +35,11 @@ These controls are quite simple, and work well for a spectator mode in a game. T
 ### Control Scheme
 
 ***W***: Forward
+
 ***A***: Strafe Left
+
 ***S***: Backward
+
 ***D***: Strafe Right
 
 ***SPACE***: Jump [Note: Only if "canJump" is true]
@@ -49,10 +56,23 @@ These controls, originially authored by mrdoob, are probably the most widely use
 
 ### Control Scheme
 
+***W***: Forward
+
+***A***: Strafe Left
+
+***S***: Backward
+
+***D***: Strafe Right
+
+***SPACE***: Jump [Note: Only if "canJump" is true]
+
+***<CUSTOM>***: Any key you decide to mark.
+
+### Overview
 
 These are the last set of controls that come with Wage as a default controls. While these controls are mainly for Third Person controls, they can be used to create a more free First Person control scheme. These controls are easy to tweak, and easy to add. Just type this into your main JS file:
 
-    Control.set("3rd");
+    Control.set("3rd", <camera>, <object>);
 
 *This can be seen in Noah's example game, Blocky*
 
