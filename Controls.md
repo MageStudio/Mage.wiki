@@ -119,34 +119,34 @@ Here are some of the key ones:
 
 External Options (Easily accessed):
 
-  - moveSpeed = 0.2;
-  - turnSpeed = 0.1;
-  - userZoom = true;
-  - userZoomSpeed = 1.0;
-  - userRotate = true;
-  - userRotateSpeed = 1.5;
-  - autoRotate = false;
-  - autoRotateSpeed = 0.1;
-  - YAutoRotation = false;
-  - minPolarAngle = 0;
-  - maxPolarAngle = Math.PI;
-  - minDistance = 0;
-  - maxDistance = Infinity;
+  - moveSpeed (default: 0.2) { The move speed of the object/camera }
+  - turnSpeed (default: 0.01) { The turning speed of the object/camera }
+  - userZoom (default: true) { Whether or not the user can zoom the camera }
+  - userZoomSpeed (default: 1) { The camera zoom speed }
+  - userRotate (default: true) { Whether or not the user can rotate }
+  - userRotateSpeed (default: 1.5) { The amount of rotation speed when the user inputs it }
+  - autoRotate (default: false) { Whether or not the camera automatically rotates }
+  - autoRotateSpeed (default: 0.1) { The rotation speed for Y axis if autoRotate is true }
+  - YAutoRotation (default: false) { Whether or not the camera automatically rotates on the Y axis }
+  - minPolarAngle (default: 0) { The minimum top-to-bottom angle the camera can be at }
+  - maxPolarAngle (default: Math.PI) { The maximum top-to-bottom angle the camera can be at }
+  - minDistance (default: 0) { The minimum amount of distance from the camera to the object }
+  - maxDistance (default: "infinity") { The maximum amount of distance from the camera to the object }
  
 Internal Options (Not so easily accessed):
 
-  - scope = this;
-  - EPS = 0.000001;
-  - PIXELS_PER_ROUND = 1800;
-  - rotateStart = new THREE.Vector2();
-  - rotateEnd = new THREE.Vector2();
-  - rotateDelta = new THREE.Vector2();
-  - zoomStart = new THREE.Vector2();
-  - zoomEnd = new THREE.Vector2();
-  - zoomDelta = new THREE.Vector2();
-  - phiDelta = 0;
-  - thetaDelta = 0;
-  - scale = 1;  
+  - scope (default: this) { The scope of the controls/camera }
+  - EPS (default: 0.000001) { The amount of dampening on the camera }
+  - PIXELS_PER_ROUND (default: 1800) { The amount of pixels per round }
+  - rotateStart (default: 0) { The starting rotation of the object }
+  - rotateEnd (default: 0, as in there is no end) { When you can't rotate anymore }
+  - rotateDelta (default: 1) { How fast you rotate the object }
+  - zoomStart (default: 1) { The starting zoom at your object }
+  - zoomEnd (default: 10) { The maximum amount you can zoom out }
+  - zoomDelta (default: 1) { The zoom speed using the middle mouse-wheel }
+  - phiDelta (default: 0) { Up and down mouse-looking }
+  - thetaDelta (default: 0) { Left and Right mouse-looking }
+  - scale (default: 1) { The scale of your "controls/camera" }
 
 
 ### This is just about all we have for you on Controls. We hope you learned something!
