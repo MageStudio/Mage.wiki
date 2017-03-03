@@ -131,7 +131,7 @@ External Options (Easily accessed):
   - minPolarAngle (default: 0) { The minimum top-to-bottom angle the camera can be at }
   - maxPolarAngle (default: Math.PI) { The maximum top-to-bottom angle the camera can be at }
   - minDistance (default: 0) { The minimum amount of distance from the camera to the object }
-  - maxDistance (default: "infinity") { The maximum amount of distance from the camera to the object }
+  - maxDistance (default: infinity) { The maximum amount of distance from the camera to the object }
  
 Internal Options (Not so easily accessed):
 
