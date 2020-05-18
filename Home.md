@@ -1,14 +1,14 @@
-# Wage Wiki
+# Mage Wiki
 
 
-### This wiki is for the sole purpose of documenting the works of the Wage engine, as well as helping any user of the Wage engine figure out the works and to answer any questions one may have while using the engine.
+### This wiki is for the sole purpose of documenting the works of the Mage engine, as well as helping any user of the Mage engine figure out the works and to answer any questions one may have while using the engine.
 
 
 ***
 
 ## Rules:
 
-1. Only ask questions directly concerning Wage and it's libraries, if the problem is concerning compatibility or cross-libraries, that is OK too, just no questions that wander from the Wage library.
+1. Only ask questions directly concerning Mage and it's libraries, if the problem is concerning compatibility or cross-libraries, that is OK too, just no questions that wander from the Wage library.
 
 2. Don't ask a question that has already been asked (or even closed), and don't re-ask a question that has been closed.
 
